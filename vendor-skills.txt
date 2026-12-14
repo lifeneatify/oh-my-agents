@@ -1,0 +1,24 @@
+# Public skills installed by scripts/install-vendor-skills.sh.
+# One skill per line: <owner/repo> <skill-name>
+# A raw download is: raw:<url> <skill-name>
+# Pin a raw URL to a commit. Do not use a branch name.
+# Lines starting with # are ignored.
+
+obra/superpowers receiving-code-review
+obra/superpowers requesting-code-review
+obra/superpowers systematic-debugging
+obra/superpowers test-driven-development
+obra/superpowers using-git-worktrees
+obra/superpowers verification-before-completion
+mattpocock/skills ask-matt
+mattpocock/skills grill-with-docs
+mattpocock/skills handoff
+mattpocock/skills prototype
+mattpocock/skills to-issues
+mattpocock/skills to-prd
+vercel-labs/agent-skills deploy-to-vercel
+leonxlnx/taste-skill design-taste-frontend
+opensite-ai/opensite-skills git-workflow
+raw:https://raw.githubusercontent.com/anthropics/claude-plugins-official/3dc50d51835dc85f7a3f77d593dd9a565a87276b/plugins/code-simplifier/agents/code-simplifier.md code-simplifier
+daymade/claude-code-skills qa-expert
+nickcrew/claude-ctx-plugin react-performance-optimization

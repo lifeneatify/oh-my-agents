@@ -1,0 +1,12 @@
+[mcp_servers.codegraph]
+command = "codegraph"
+args = ["serve", "--mcp"]
+
+[permission]
+"curl *" = "deny"
+"wget *" = "deny"
+"aria2c *" = "deny"
+"axel *" = "deny"
+"fetch *" = "deny"
+"python3 -c *" = "deny"
+"python -c *" = "deny"
