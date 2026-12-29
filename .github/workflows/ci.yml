@@ -1,0 +1,22 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ensure shellcheck
+        run: command -v shellcheck >/dev/null 2>&1 || brew install shellcheck
+      - name: Lint
+        run: sh tests/lint.sh
+      - name: Smoke
+        run: sh tests/smoke.sh
+      - name: Behavior
+        run: sh tests/behavior.sh

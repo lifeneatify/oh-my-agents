@@ -1,0 +1,20 @@
+{
+  "mcp": {
+    "codegraph": {
+      "type": "local",
+      "command": ["codegraph", "serve", "--mcp"],
+      "enabled": true
+    }
+  },
+  "permission": {
+    "bash": {
+      "curl *": "deny",
+      "wget *": "deny",
+      "aria2c *": "deny",
+      "axel *": "deny",
+      "fetch *": "deny",
+      "python3 -c *": "deny",
+      "python -c *": "deny"
+    }
+  }
+}
